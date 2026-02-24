@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Thinking Step Component</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="https://www.ryedesign.studio/ai-assistant" class="back-button">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z" fill="currentColor"/></svg>
+    Back to Darcy's Case Study
+  </a>
+  <div class="demo-container">
+
+    <div class="demo-toggle-bar">
+      <button class="demo-toggle-btn active" id="toggleA" onclick="switchMode('A')">
+        <svg class="m3-check" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/></svg>
+        Collapsed
+      </button>
+      <button class="demo-toggle-btn" id="toggleB" onclick="switchMode('B')">
+        <svg class="m3-check" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/></svg>
+        Expanded
+      </button>
+    </div>
+
+    <!-- Chat message bubble -->
+    <div class="chat-message">
+      <div class="chat-avatar">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="28" height="28" rx="14" fill="url(#paint0_radial_234_15931)"/>
+          <path d="M9.01519 7.56814L8.16667 5.75L7.31814 7.56814L5.5 8.41667L7.31814 9.26519L8.16667 11.0833L9.01519 9.26519L10.8333 8.41667L9.01519 7.56814Z" fill="white"/>
+          <path d="M14.1667 7.08333C14.4404 7.08333 14.6864 7.25072 14.7868 7.50541L16.5662 12.0171L21.0779 13.7965C21.3326 13.8969 21.5 14.1429 21.5 14.4167C21.5 14.6904 21.3326 14.9364 21.0779 15.0368L16.5662 16.8162L14.7868 21.3279C14.6864 21.5826 14.4404 21.75 14.1667 21.75C13.8929 21.75 13.6469 21.5826 13.5465 21.3279L11.7671 16.8162L7.25541 15.0368C7.00072 14.9364 6.83333 14.6904 6.83333 14.4167C6.83333 14.1429 7.00072 13.8969 7.25541 13.7965L11.7671 12.0171L13.5465 7.50541C13.6469 7.25072 13.8929 7.08333 14.1667 7.08333Z" fill="white"/>
+          <defs>
+            <radialGradient id="paint0_radial_234_15931" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(30.4992 -2.49915) rotate(135) scale(46.6667 59.7097)">
+              <stop stop-color="#B8E7FF"/>
+              <stop offset="0.3" stop-color="#0099FF"/>
+              <stop offset="0.45" stop-color="#5C7FFF"/>
+              <stop offset="0.6" stop-color="#8575FF"/>
+              <stop offset="0.8" stop-color="#962EFF"/>
+            </radialGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="chat-bubble">
+        <p class="chat-text">Perfect. Here's the workflow I'll run to generate your report:</p>
+
+        <!-- Steps Container -->
+        <div class="steps-container expanded" id="stepsContainer" style="margin-top: 16px;">
+          <!-- Steps injected by JS -->
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
